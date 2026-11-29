@@ -1,13 +1,21 @@
 {
- "key": "69c4d4e9",
+ "key": "da89561b",
  "stars": 5,
- "contributions": 194,
+ "contributions": 250,
  "repos": 5,
  "followers": 1,
  "languages": [
   [
+   "JavaScript",
+   2719958
+  ],
+  [
+   "CSS",
+   711987
+  ],
+  [
    "HTML",
-   225945
+   661103
   ]
  ],
  "days": [
@@ -87,7 +95,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 56,
     "day": 29,
     "today": true
    },
@@ -100,7 +108,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 6
  },
  "pins": [
@@ -125,7 +133,7 @@
    "text": "Hybrid Music Streaming, Realtime DSP Audio Engine & Liquid Glass UI for Windows. Streams YouTube Music, SoundCloud, Spotify Playlists & Local Files with a Click-Through Gaming HUD.",
    "fork": false,
    "stars": 1,
-   "language": null,
+   "language": "JavaScript",
    "topics": [
     "discord-rpc",
     "dsp",
@@ -161,7 +169,7 @@
    "text": "Hybrid Music Streaming, Realtime DSP Audio Engine & Liquid Glass UI for Windows. Streams YouTube Music, SoundCloud, Spotify Playlists & Local Files with a Click-Through Gaming HUD.",
    "fork": false,
    "stars": 1,
-   "language": null,
+   "language": "JavaScript",
    "topics": [
     "discord-rpc",
     "dsp",
