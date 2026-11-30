@@ -1,5 +1,5 @@
 {
- "key": "da89561b",
+ "key": "e13bb031",
  "stars": 5,
  "contributions": 250,
  "repos": 5,
@@ -97,9 +97,13 @@
    {
     "c": 56,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
