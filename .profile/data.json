@@ -1,8 +1,8 @@
 {
- "key": "2d15befd",
+ "key": "2ac2872a",
  "stars": 6,
- "contributions": 261,
- "repos": 5,
+ "contributions": 265,
+ "repos": 7,
  "followers": 1,
  "languages": [
   [
@@ -120,7 +120,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 6,
     "day": 4,
     "today": true
    },
@@ -209,6 +209,24 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "scoop-bucket",
+   "url": "https://github.com/VengeanceUtilities/scoop-bucket",
+   "text": "Scoop bucket for Vengeance Desktop (no SmartScreen prompt, no install wizard)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "winget-pkgs",
+   "url": "https://github.com/VengeanceUtilities/winget-pkgs",
+   "text": "The Microsoft community Windows Package Manager manifest repository",
+   "fork": true,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
