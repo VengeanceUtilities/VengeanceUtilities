@@ -1,5 +1,5 @@
 {
- "key": "db9d8cba",
+ "key": "fed433bb",
  "stars": 7,
  "contributions": 270,
  "repos": 7,
@@ -97,9 +97,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
