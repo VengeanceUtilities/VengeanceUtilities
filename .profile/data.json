@@ -1,5 +1,5 @@
 {
- "key": "fed433bb",
+ "key": "220adabc",
  "stars": 7,
  "contributions": 270,
  "repos": 7,
@@ -102,9 +102,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
