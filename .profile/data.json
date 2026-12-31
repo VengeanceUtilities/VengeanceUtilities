@@ -1,5 +1,5 @@
 {
- "key": "cb2edb29",
+ "key": "d21bbd26",
  "stars": 7,
  "contributions": 284,
  "repos": 7,
@@ -124,15 +124,19 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 6
  },
  "pins": [
